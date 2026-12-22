@@ -48,3 +48,6 @@ next-env.d.ts
 # SpacetimeDB module install and the bundle `spacetime publish` rebuilds
 spacetimedb/node_modules
 spacetimedb/dist
+
+# Ignore explainer file
+EcoBite-Explainer.md
